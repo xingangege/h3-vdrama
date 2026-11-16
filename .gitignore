@@ -1,0 +1,16 @@
+﻿# 输出与临时文件
+*.tmp
+_before_*.md
+*.log
+
+# 素材（图片/视频不进仓库）
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.mov
+models/
+
+# 系统
+.DS_Store
+Thumbs.db
